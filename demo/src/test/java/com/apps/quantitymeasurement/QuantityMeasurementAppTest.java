@@ -104,5 +104,4 @@ public class QuantityMeasurementAppTest {
         Inches inches1 = new Inches(5.0);
         assertTrue(inches1.equals(inches1));
     }
-
 }
